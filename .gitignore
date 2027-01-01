@@ -1,0 +1,21 @@
+node_modules/
+dist/
+releases/
+.DS_Store
+*.log
+
+# Android signing secrets & local SDK config (NEVER commit!)
+android/keystore/
+android/keystore.properties
+android/local.properties
+*.jks
+*.keystore
+*.apk
+*.aab
+
+# Local databases & env files
+*.db
+*.sqlite
+*.sqlite3
+.env
+.env.*
